@@ -1,3 +1,3 @@
-print("Raju")
+print("Raj")
 print("Ram")
 print("bhuvi")
